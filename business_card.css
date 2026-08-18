@@ -1,6 +1,6 @@
 :root {
     --bg: #eee;
-    --bg-secondary: #b4c4d8;
+    --bg-secondary: #d3e1f3;
     --text: #111;
     --text-secondary: #354355;
 }
@@ -8,8 +8,8 @@
 body:has(#theme-toggle:checked) {
     --bg: #222;
     --bg-secondary: #2e3847;
-    --text: #aaa;
-    --text-secondary: #95a1b8;
+    --text: #ccc;
+    --text-secondary: #aebcd6;
 }
 
 body {
@@ -24,15 +24,38 @@ a {
     color: inherit;
 }
 
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 8px;
+}
+
+.header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
 .theme-select {
     position: absolute;
     right: 20px;
     top: 20px;
+    cursor: pointer;
 }
 
-.contact {
+.card {
     display: flex;
     flex-direction: column;
+    background-color: var(--bg-secondary);
+    width: fit-content;
+    padding: 12px;
+    border-radius: 20px;
+    margin: 12px;
+}
+
+.card-head {
+    font-size: 18px;
+    margin-bottom: 8px;
 }
 
 .profile-pic {
@@ -40,4 +63,5 @@ a {
     height: 150px;
     border-radius: 100%;
     border: 2px var(--text-secondary) solid;
+    margin: 16px;
 }
