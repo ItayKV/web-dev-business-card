@@ -1,0 +1,27 @@
+body {
+    background-color: #eee;
+    color: #111;
+    font-family: 'Arial';
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+body:has(#theme-toggle:checked) {
+    background-color: #222;
+    color: #aaa
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.theme-select {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+}
+
+.contact {
+    display: flex;
+    flex-direction: column;
+}
