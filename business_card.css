@@ -12,11 +12,22 @@ body:has(#theme-toggle:checked) {
     --text-secondary: #aebcd6;
 }
 
+* {
+    box-sizing: border-box;
+}
+
 body {
     background-color: var(--bg);
     color: var(--text);
     font-family: 'Arial';
+    line-height: 1.4;
     transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.page-wrapper {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
 }
 
 a {
